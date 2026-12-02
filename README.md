@@ -66,8 +66,14 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shamseldien&show_icons=true&hide_rank=true&count_private=true&include_all_commits=true&theme=github_dark&hide_border=true" height="160" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Shamseldien&layout=compact&langs_count=6&theme=github_dark&hide_border=true" height="160" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shamseldien&theme=github_dark" width="100%" alt="Profile details" />
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.hackclub.dev/api?username=Shamseldien&show_icons=true&hide_rank=true&count_private=true&include_all_commits=true&theme=github_dark&hide_border=true" height="165" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com?user=Shamseldien&theme=github-dark-blue&hide_border=true" height="165" alt="GitHub streak" />
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.hackclub.dev/api/top-langs?username=Shamseldien&layout=compact&langs_count=6&theme=github_dark&hide_border=true" height="165" alt="Top languages" />
 </p>
 
 <p align="center"><i>Open to interesting mobile projects and collaborations. Feel free to reach out! 🤝</i></p>
