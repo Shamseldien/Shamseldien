@@ -1,5 +1,5 @@
 <h1 align="center">Hi there 👋 I'm Shams Eldien Mahmoud</h1>
-<h3 align="center">Senior Mobile App Developer · Flutter & Dart</h3>
+<h3 align="center">Senior Mobile Developer · Flutter · Native Android & iOS · Web & Desktop</h3>
 
 <p align="center">
   <a href="https://eg.linkedin.com/in/shamseldien"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -11,11 +11,13 @@
 
 ### 🚀 About me
 
-- 📱 **5+ years** building cross-platform mobile apps with **Flutter & Dart** for Android and iOS
+- 📱 **5+ years** building apps with **Flutter & Dart** across **Android, iOS, Web and Desktop** from a single codebase
+- 🤖 Comfortable going **native** when needed: **Android (Kotlin / Java)** and **iOS (Swift)**, platform channels, native SDKs and plugins
 - 🏢 Senior Mobile App Developer at **Safasoft**, where I've shipped **7 production apps in 2 years**
 - 🕋 Led delivery of government-commissioned platforms for the **Egyptian Ministry of Tourism and Antiquities**, including Hajj & Umrah apps used by pilgrims and supervisors
 - 🧱 I care about clean, maintainable code: **Clean Architecture, BLoC / Cubit, Feature-First**
 - 🎥 Experienced with real-time features: **WebRTC video/audio group calls**, live tracking, push notifications
+- 🖥️ Built **Flutter Desktop** apps (including a POS system) and **Flutter Web** dashboards & sites
 - 🌍 Bilingual apps (**Arabic / English**), offline-first support, and full ownership from design to store release
 
 ---
@@ -23,11 +25,13 @@
 ### 🛠️ Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,androidstudio,firebase,sqlite,git,github,gitlab,vscode&perline=11" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,swift,androidstudio,apple,firebase,sqlite,html,css,js,git,github,gitlab,vscode&perline=16" alt="Tech stack" />
 </p>
 
 | Area | Tools |
 |---|---|
+| **Platforms** | Android · iOS · Web · Windows · macOS · Linux |
+| **Native** | Kotlin · Java · Android SDK · Swift · iOS · Platform Channels · Native plugins |
 | **Architecture** | Clean Architecture · MVVM · MVC · BLoC · Cubit · Feature-First |
 | **Real-time** | WebRTC · Firebase FCM · Push Notifications · Group Calls · Video/Audio Streaming |
 | **Networking** | REST APIs · Dio · HTTP · JSON |
